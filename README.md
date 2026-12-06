@@ -12,6 +12,7 @@
 - 🏢 **Programmer Analyst at Cognizant** (joined November 2025). I completed one year in the **Quality Engineering & Assurance (QEA)** program and moved from Programmer Analyst Trainee to Programmer Analyst.
 - 🧪 I work on **manual and automation testing**: test design, regression suites, and UI automation with **Selenium** and **Playwright (JavaScript)**.
 - 🛠️ When a sprint is overloaded, I pick up **development tasks** alongside testing.
+- 🤖 I use **AI tools and prompt engineering** in my daily work: generating test cases and test data, speeding up automation scripts, and debugging code with LLM assistants.
 - 🚀 I'm working toward **Full Stack Developer** and **Python Developer** roles. Because I come from testing, every project I build ships with automated tests and CI.
 
 ---
@@ -41,6 +42,15 @@
 ![Cucumber](https://img.shields.io/badge/Cucumber_BDD-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-6B7280?style=for-the-badge&logo=checkmarx&logoColor=white)
+
+**AI & Prompt Engineering**
+<br>
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Tools**
 <br>
