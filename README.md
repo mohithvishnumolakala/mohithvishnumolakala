@@ -2,7 +2,7 @@
 <h3 align="center">Programmer Analyst @ Cognizant · Quality Engineer → Full Stack & Python Developer</h3>
 
 <p align="center">
-  📍 Guntur, India &nbsp;·&nbsp; 🧪 Manual + Automation Testing &nbsp;·&nbsp; 💻 Building full-stack apps
+  📍 Guntur, India &nbsp;·&nbsp; 📞 +91 9703026136 &nbsp;·&nbsp;  🧪 Manual + Automation Testing &nbsp;·&nbsp; 💻 Building full-stack apps
 </p>
 
 ---
