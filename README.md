@@ -9,11 +9,12 @@
 
 ### 🙋 About me
 
-- 🏢 **Programmer Analyst at Cognizant** (joined November 2025). I completed one year in the **Quality Engineering & Assurance (QEA)** program and moved from Programmer Analyst Trainee to Programmer Analyst.
-- 🧪 I work on **manual and automation testing**: test design, regression suites, and UI automation with **Selenium** and **Playwright (JavaScript)**.
-- 🛠️ When a sprint is overloaded, I pick up **development tasks** alongside testing.
-- 🤖 I use **AI tools and prompt engineering** in my daily work: generating test cases and test data, speeding up automation scripts, and debugging code with LLM assistants.
-- 🚀 I'm working toward **Full Stack Developer** and **Python Developer** roles. Because I come from testing, every project I build ships with automated tests and CI.
+- 🏢 Programmer Analyst at Cognizant, where I work mainly on manual and automation testing (Java, Selenium, Playwright).
+- 🚀 When a sprint is overloaded, I also pick up development tasks alongside my testing work.
+- 💡 I'm very interested in development, especially Python and Full Stack (React, Node.js/Express, SQL), and I learn and build something new every day.
+- 🚀 My personal projects, like an Expense Tracker and a Playwright + Cucumber BDD framework, come from that daily practice.
+- 🤖 I use LLM tools and prompt engineering to learn faster and speed up coding, and I always review the output myself.
+- 🎯 Looking for a Python Developer or Full Stack Developer role where I can grow as a developer.
 
 ---
 
